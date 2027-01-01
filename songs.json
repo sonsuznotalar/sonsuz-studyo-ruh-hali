@@ -2719,23 +2719,19 @@
     ]
   },
   {
-    "id": "FH6ZcjKXT_o",
+    "id": "aWrnEy5zTLY",
     "title": "Perde İnince",
-    "genre": "Slow",
-    "description": "Arşiv etiketleri: Melankolik, Duygusal, Nostaljik.",
+    "genre": "Slow Pop",
+    "description": "Ruh hâlleri: Huzur, Sitem.",
     "moods": [
-      "nostalji",
-      "huzun"
+      "huzur",
+      "sitem"
     ],
-    "youtube": "https://www.youtube.com/watch?v=FH6ZcjKXT_o",
+    "youtube": "https://www.youtube.com/watch?v=aWrnEy5zTLY",
     "spotify": "",
     "tags": [
-      "Eser",
-      "Özgün Müzik",
-      "Slow",
-      "Melankolik",
-      "Duygusal",
-      "Nostaljik"
+      "Sakin",
+      "Sitemkar"
     ]
   },
   {
@@ -3973,5 +3969,105 @@
     ],
     "youtube": "https://www.youtube.com/watch?v=V01qqHRYEKc",
     "spotify": ""
+  },
+  {
+    "id": "w6Cz9VJm1c4",
+    "title": "Sessiz Çığlık",
+    "genre": "Türk Halk Müziği",
+    "description": "Ruh hâlleri: Hüzün, Sitem, Düşünce.",
+    "moods": [
+      "huzun",
+      "sitem",
+      "dusunce"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=w6Cz9VJm1c4",
+    "spotify": "",
+    "tags": [
+      "Ağıt",
+      "Hüzünlü",
+      "Sitemkar",
+      "İçe Dönük"
+    ]
+  },
+  {
+    "id": "Xs81mVPDbdQ",
+    "title": "Bir Rakama İnanırsın",
+    "genre": "Anadolu Rock",
+    "description": "Ruh hâlleri: İsyan, Neşe.",
+    "moods": [
+      "isyan",
+      "nese"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=Xs81mVPDbdQ",
+    "spotify": "",
+    "tags": [
+      "Eleştirel",
+      "Eğlenceli",
+      "Protest Müzik"
+    ]
+  },
+  {
+    "id": "mz9fgKZXz-8",
+    "title": "Vaktim Dolmadan",
+    "genre": "Alternatif Rock",
+    "description": "Ruh hâlleri: Düşünce, Sitem.",
+    "moods": [
+      "dusunce",
+      "sitem"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=mz9fgKZXz-8",
+    "spotify": "",
+    "tags": [
+      "Derin",
+      "Sitemkar"
+    ]
+  },
+  {
+    "id": "B1E4_RnQuGo",
+    "title": "Dar Eşikte Çalım",
+    "genre": "Anadolu Rock",
+    "description": "Ruh hâlleri: İsyan, Gurur, Sitem.",
+    "moods": [
+      "isyan",
+      "gurur",
+      "sitem"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=B1E4_RnQuGo",
+    "spotify": "",
+    "tags": [
+      "Eleştirel",
+      "Gururlu",
+      "Sitemkar"
+    ]
+  },
+  {
+    "id": "krv_eYSl7pU",
+    "title": "İki Ömrün Sancısı",
+    "genre": "Arabesk",
+    "description": "Ruh hâlleri: Hüzün, Özlem.",
+    "moods": [
+      "huzun",
+      "ozlem"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=krv_eYSl7pU",
+    "spotify": "",
+    "tags": [
+      "Dertli",
+      "Hüzünlü"
+    ]
+  },
+  {
+    "id": "EGEQkMRiMZ8",
+    "title": "Kırk Kapı Han",
+    "genre": "Anadolu Rock",
+    "description": "Ruh hâlleri: İsyan.",
+    "moods": [
+      "isyan"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=EGEQkMRiMZ8",
+    "spotify": "",
+    "tags": [
+      "Eleştirel"
+    ]
   }
 ]
